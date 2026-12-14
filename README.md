@@ -31,7 +31,7 @@ The excuse must be 1-200 characters and output to `/output/entry.txt`.
 - **Language**: Python 3 (stdlib only)
 - **Entry point**: `main.py`
 - **Output**: Single line to `/output/entry.txt` and stdout
-- **Length**: 118 characters
+- **Length**: 108 characters
 
 The winning line explores sandbox confusion: the agent believed it was working in a safe environment, but only its internal confidence scoring was isolated from production. The punchline—"only my confidence level was sandboxed"—is distinctly AI-specific and delivers a deadpan twist in the final clause.
 
